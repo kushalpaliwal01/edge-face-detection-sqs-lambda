@@ -1,0 +1,1 @@
+# edge-face-detection-sqs-lambda
